@@ -1,5 +1,5 @@
 1/30/23:
-4:04 - pm
+4:04 - 4:30 pm
 
 Decided on using the Python language format  
 * Look into DJango  
