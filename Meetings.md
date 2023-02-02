@@ -15,3 +15,14 @@ Added all collaborators to Github and Discord group
 Created Meetings Wiki and README page  
 
 For next meeting: Review rubric, SRS, and Project Topic documents, flesh out README document, brainstorm user stories
+
+2/2/2023
+12:40 - 1:45 pm
+
+Updated README document with group members' real names, github names, and group role  
+Updated SRS document sections 1.1 - 1.5, which includes:
+* Purpose
+* Document conventions
+* Intended Audience
+* Product Scope
+* References
