@@ -15,14 +15,36 @@ Added all collaborators to Github and Discord group
 Created Meetings Wiki and README page  
 
 For next meeting: Review rubric, SRS, and Project Topic documents, flesh out README document, brainstorm user stories
+Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett, Marasia Harris
 
 2/2/2023
 12:40 - 1:45 pm
 
 Updated README document with group members' real names, github names, and group role  
 Updated SRS document sections 1.1 - 1.5, which includes:
-* Purpose
-* Document conventions
-* Intended Audience
-* Product Scope
-* References
+* Purpose - Claire Justis
+* Document conventions - Katelynn Jett
+* Intended Audience - Claire Justis
+* Product Scope - Katelynn Jett
+* References - Claire Justis
+
+Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett
+
+2/6/2023
+3:30 - 5:00 pm
+
+Assigned issues to make note of contributors' assigned portions of the repo for Sprint 1:
+* Wyatt Shanahan: README document (issue #1)
+* Claire Justis: Meetings Wiki (issue #2)
+* Katelynn Jett: User Stories Wiki (issue #3)
+Update section 2 of the SRS Document:
+* 2.1 Product Perspective - Claire Justis
+* 2.2 Product Functions - Claire Justis
+* 2.3 User Classes and Characteristics - Claire Justis
+* 2.4 Operating Environment - Claire Justis
+* 2.5 Design and Implementation Constraints - Wyatt Shanahan
+
+Obtained clarification on various project aspects from lab instructor
+
+
+Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett
