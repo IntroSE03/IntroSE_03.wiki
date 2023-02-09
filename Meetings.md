@@ -25,7 +25,7 @@ Updated SRS document sections 1.1 - 1.5, which includes:
 * Purpose - Claire Justis
 * Document conventions - Katelynn Jett
 * Intended Audience - Claire Justis
-* Product Scope - Katelynn Jett
+* Product Scope - Wyatt Shanahan
 * References - Claire Justis
 
 Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett
@@ -48,3 +48,19 @@ Obtained clarification on various project aspects from lab instructor
 
 
 Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett
+
+2/8/2023
+7:20 - 8:40
+
+README document compelete: Wyatt Shanahan
+User stories work in progress: Katelynn Jett
+SRS sections:
+3.1 User Interface: Marasia Harris
+4.1 Performance Requirements: Claire Justis
+4.2 Safety Requirements: Marasia Harris
+4.3 Security Requirements: Marasia Harris
+4.4 Software Quality Attributes: Claire Justis
+5 Other Requirements: Wyatt Shanahan
+Appendix A-C: Wyatt Shanahan
+
+Contributors present: Claire Justis, Wyatt Shanahan, Marasia Harris
