@@ -1,5 +1,5 @@
 User Stories
-
+[User_Stories.odt](https://github.com/ClaireG-J/IntroSE_03/files/10704568/User_Stories.odt)
 Customer User Stories
 Login
 Create Account
@@ -16,7 +16,9 @@ Approve product listings
 Seller User Stories
 Create a product listing
 Upload product photos
-Update product info
+Update pr
+[User_Stories.odt](https://github.com/ClaireG-J/IntroSE_03/files/10704568/User_Stories.odt)
+oduct info
 Delete products
 Be notified of sales orders
 
