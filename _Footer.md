@@ -16,9 +16,7 @@ Approve product listings
 Seller User Stories
 Create a product listing
 Upload product photos
-Update pr
-[User_Stories.odt](https://github.com/ClaireG-J/IntroSE_03/files/10704568/User_Stories.odt)
-oduct info
+Update product info
 Delete products
 Be notified of sales orders
 
