@@ -1,3 +1,5 @@
+# Sprint 1
+
 **1/30/23:
 4:04 - 4:30 pm**
 
@@ -69,3 +71,20 @@ SRS sections:
 * 4.4 Software Quality Attributes: Claire Justis
 * 5 Other Requirements: Wyatt Shanahan
 * Appendix A-C: Wyatt Shanahan
+
+# Sprint 2
+
+**2/13/23
+3:30 - 5:00 pm**  
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett*  
+
+Decided on scope of user classes, including permissions  
+Decided on using MySQL relational database framework for external data storage/management  
+Created framework for UML Class diagrams  
+Created framework for Use Case Diagrams  
+
+To look into for next meeting:  
+Wyatt: UML Class Diagrams
+Katelynn: User Story Diagrams
+Claire: Use Case Diagrams
+
