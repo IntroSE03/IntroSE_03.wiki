@@ -84,7 +84,14 @@ Created framework for UML Class diagrams
 Created framework for Use Case Diagrams  
 
 To look into for next meeting:  
-Wyatt: UML Class Diagrams
-Katelynn: User Story Diagrams
-Claire: Use Case Diagrams
+Wyatt: UML Class Diagrams  
+Katelynn: User Story Diagrams  
+Claire: Use Case Diagrams  
+
+**2/20/23  
+3:30 - 5:00 pm**
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett* 
+
+Created Use case diagram for Seller  
+Outline created for Buyer and Admin Use case Diagrams  
 
