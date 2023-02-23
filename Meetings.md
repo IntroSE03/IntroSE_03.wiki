@@ -95,3 +95,13 @@ Claire: Use Case Diagrams
 Created Use case diagram for Seller  
 Outline created for Buyer and Admin Use case Diagrams  
 
+
+**2/23/23  
+12:30 - 1:45 pm**
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett* 
+
+Updates made to Use Case Diagrams
+UML Class Diagram created
+UML Sequence Diagrams outlined
+UML State Diagrams outlined
+
