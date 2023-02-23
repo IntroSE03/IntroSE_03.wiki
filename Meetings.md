@@ -100,8 +100,8 @@ Outline created for Buyer and Admin Use case Diagrams
 12:30 - 1:45 pm**
 *Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett* 
 
-Updates made to Use Case Diagrams
-UML Class Diagram created
-UML Sequence Diagrams outlined
-UML State Diagrams outlined
+Updates made to Use Case Diagrams  
+UML Class Diagram created  
+UML Sequence Diagrams outlined  
+UML State Diagrams outlined  
 
