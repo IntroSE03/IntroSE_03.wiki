@@ -89,7 +89,7 @@ Katelynn: User Story Diagrams
 Claire: Use Case Diagrams  
 
 **2/20/23  
-3:30 - 5:00 pm**
+3:30 - 5:00 pm**  
 *Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett* 
 
 Created Use case diagram for Seller  
@@ -97,7 +97,7 @@ Outline created for Buyer and Admin Use case Diagrams
 
 
 **2/23/23  
-12:30 - 1:45 pm**
+12:30 - 1:45 pm**  
 *Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett* 
 
 Updates made to Use Case Diagrams  
@@ -105,3 +105,14 @@ UML Class Diagram created
 UML Sequence Diagrams outlined  
 UML State Diagrams outlined  
 
+
+**2/27/23
+3:30 - 5:00 pm**  
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett*   
+UML Class Diagram Complete  
+UML Sequence Diagrams partially Complete  
+UML State Diagrams Complete  
+To be Done:  
+UML Activity Diagrams  
+Architectural Design Diagram  
+Component-Level Design Diagram  
