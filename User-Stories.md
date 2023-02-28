@@ -25,14 +25,13 @@ Be notified of sales orders
 ## User Story 1  
 As a customer, I want to login to my <PROJECT> account.  
 Acceptance Criteria:  
-### Scenario 1:  
+**Scenario 1:**  
 	- Given the customer has accessed the login page  
 	- And the customer has a <PROJECT> account  
 	- And the customer has provided valid input for the entry fields  
 	- When the customer enters their correct username and password  
-	- Then the website should redirect the customer to the account page that displays  
-	the account information associated with the customer.  
-### Scenario 2:  
+	- Then the website should redirect the customer to the account page that displays the account information associated with the customer.  
+**Scenario 2:**  
 	- Given the customer has accessed the login page  
 	- And the customer does not have a <PROJECT> account  
 	- When the customer clicks the link to create an account  
@@ -41,8 +40,8 @@ Acceptance Criteria:
 	- That will be used to create their new customer account  
 ## User Story 2  
 As a customer, I want to know when I have entered my account information incorrectly so that I can attempt to login again or to recover my account   information or change my password if needed.  
-### Acceptance Criteria:  
-### Scenario 1:  
+Acceptance Criteria:  
+**Scenario 1:**  
 	- Given the customer has accessed the login page  
 	- And the customer has a <PROJECT> account  
 	- And the customer enters incorrect account information  
@@ -55,47 +54,41 @@ As a customer, I want to know when I have entered my account information incorre
 	- And update the password information of that customer’s account to the new input  
 ## User Story 3  
 As a customer, I want to browse available products for sale.  
-### Acceptance Criteria:  
-### Scenario 1:  
+Acceptance Criteria:  
+**Scenario 1:**  
 	- Given the customer has accessed the shop page  
 	- And the customer does not have a <PROJECT> account  
-	- Then the page will display the product information for the  
-	products with the highest sales values.  
-### Scenario 2:  
+	- Then the page will display the product information for the products with the highest sales values.  
+**Scenario 2:**  
 	- Given the customer has accessed the shop page  
 	- And the customer does not have a <PROJECT> account  
-	- Then the page will display the product information for products  
-	that are related to the customer’s previous order history.  
+	- Then the page will display the product information for products that are related to the customer’s previous order history.  
 ## User Story 4  
 As a customer, I want to search for a specific type of product for sale.  
-### Acceptance Criteria:  
-### Scenario 1:  
+Acceptance Criteria:  
+**Scenario 1:**  
 	- Given the customer has accessed the shop page  
 	- When the customer enters information into the search field  
-	- Then the page will display the product information for the  
-	products related to the entered information.  
+	- Then the page will display the product information for the products related to the entered information.  
 ## User Story 5  
 As a customer, I want to add products to my cart.  
-### Acceptance Criteria:  
-### Scenario 1:  
+Acceptance Criteria:  
+**Scenario 1:**  
 	- Given the customer has accessed the shop page  
-	- And has clicked a product lick that has  
-	  redirected the customer to a product information page  
+	- And has clicked a product lick that has redirected the customer to a product information page  
 	- And the customer has a <PROJECT> account  
 	- When the customer clicks the button that reads “Add to Cart”  
-	- Then the website should add the product information to the  
-	cart page that is associated with the customer’s account.  
+	- Then the website should add the product information to the cart page that is associated with the customer’s account.  
 ## User Story 14  
 As a customer, I want to be able to be able to navigate to a settings page so that I can manage my personal information.  
-### Acceptance Criteria:  
-### Scenario 1:  
+Acceptance Criteria:  
+**Scenario 1:**  
 	- Given the customer has a <PROJECT> account  
 	- And the customer is logged in  
 	- When the customer clicks the settings link  
 	- Then the website will redirect the customer to the settings page  
-### Scenario 2:  
+**Scenario 2:**  
 	- Given the customer is logged in to their <PROJECT> account  
 	- And the customer is on the settings page  
-	- When the customer clicks the option to edit  
-	enters new personal information and clicks save   
+	- When the customer clicks the option to edit enters new personal information and clicks save   
         - Then the app will display a message saying that “all changes have been saved.”  
