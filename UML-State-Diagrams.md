@@ -1,22 +1,22 @@
-State Diagram for User stories 1 and 2  
+### State Diagram for User stories 1 and 2  
 
-[StateDiagram1.pdf](https://github.com/ClaireG-J/IntroSE_03/files/10853615/StateDiagram1.pdf)  
+<kbd>![Sate diagram 1-2](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram1.jpg)<\kbd>
 
-State Diagram for User story 3  
+### State Diagram for User story 3  
 
-[State Diagram US 3.pdf](https://github.com/ClaireG-J/IntroSE_03/files/10853626/State.Diagram.US.3.pdf)  
+<kbd>![state diagram 3](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/State%20Diagram%20US%203.jpg)<\kbd>
 
-State Diagram for User story 4  
+### State Diagram for User story 4  
 
-[StateDiagram US 4.pdf](https://github.com/ClaireG-J/IntroSE_03/files/10853628/StateDiagram.US.4.pdf)  
+<kbd>![state diagram 4](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram%20US%204.jpg)<\kbd>
 
-State Diagram for User story 5
+### State Diagram for User story 5
 
-[StateDiagram US 5.pdf](https://github.com/ClaireG-J/IntroSE_03/files/10853630/StateDiagram.US.5.pdf)  
+<kbd>![state diagram 5](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram%20US%205.jpg)<\kbd>
 
-State Diagram for User story 14  
+### State Diagram for User story 14  
 
-[StateDiagram US 14.pdf](https://github.com/ClaireG-J/IntroSE_03/files/10853642/StateDiagram.US.14.pdf)  
+<kbd>![state diagram 14](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram%20US%2014.jpg)<\kbd>
 
 
 
