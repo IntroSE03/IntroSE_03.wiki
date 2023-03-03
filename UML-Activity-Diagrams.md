@@ -4,5 +4,6 @@ This activity diagram encompasses all user stories
 
 This activity diagram encompasses seller stories
 
-
 This activity diagram encompasses admin stories
+
+![](https://github.com/ClaireG-J/IntroSE_03/blob/12-uml-activity-diagrams/Activity%20diagram%20by%20role.jpeg)
