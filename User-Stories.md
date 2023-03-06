@@ -112,3 +112,15 @@ Acceptance Criteria:
 	When the admin clicks the button to deny the listing  
 	Then the listing remains suspended  
 	And a message is sent to the seller announcing the product denial  
+## User Story 8
+As a seller, I want to add a listing for a product to the <PROJECT>
+Acceptance Criteria:
+**Scenario 1:**
+        Given the seller has logged in
+        When the seller selects to add a new listing
+        Then the <PROJECT> will redirect to an entry form
+        When the seller enters product information
+        Then the <PROJECT> will record the information to the database
+        Then a message is displayed to the seller that confirms listing addition
+        And a message is displayed to the seller says the product is pending review
+
