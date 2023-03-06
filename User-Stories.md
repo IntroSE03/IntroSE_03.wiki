@@ -113,7 +113,7 @@ Acceptance Criteria:
 	Then the listing remains suspended  
 	And a message is sent to the seller announcing the product denial  
 ## User Story 8  
-As a seller, I want to add a listing for a product to the <PROJECT>  
+As a seller, I want to add a listing for a product  
 Acceptance Criteria:  
 **Scenario 1:**  
         Given the seller has logged in  
