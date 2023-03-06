@@ -22,3 +22,6 @@
 
 <kbd>![state diagram 7](https://github.com/ClaireG-J/IntroSE_03/blob/69ed4efd65f510bea47a3e058b56fe791bdd73fe/State%20Diagram%20US%207.jpeg)<\kbd>
 
+### State diagram for User story 8  
+
+<kbd>![state diagram 8](https://github.com/ClaireG-J/IntroSE_03/blob/979a036eed3bd49464f38f02ab788236b9dc25a4/State%20Diagram%20US%208.jpeg)<\kbd>
