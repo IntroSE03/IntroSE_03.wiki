@@ -14,9 +14,11 @@
 
 <kbd>![state diagram 5](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram%20US%205.jpg)<\kbd>
 
-### State Diagram for User story 14  
+### State Diagram for User story 6  
 
 <kbd>![state diagram 14](https://github.com/ClaireG-J/IntroSE_03/blob/e06ec592e410e9b018b0852219e8a9458a906853/StateDiagram%20US%2014.jpg)<\kbd>
 
+### State Diagram for User story 7
 
+<kbd>![state diagram 7](https://github.com/ClaireG-J/IntroSE_03/blob/69ed4efd65f510bea47a3e058b56fe791bdd73fe/State%20Diagram%20US%207.jpeg)<\kbd>
 
