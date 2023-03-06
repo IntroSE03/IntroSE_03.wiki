@@ -116,3 +116,11 @@ To be Done:
 UML Activity Diagrams  
 Architectural Design Diagram  
 Component-Level Design Diagram  
+
+**3/6/23
+3:30 - 5:00 pm**  
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett, Marasia Harris*   
+Sequence diagrams complete  
+User stories 7 and 8 created  
+Architecture Diagram started  
+Component-level Diagrams started  
