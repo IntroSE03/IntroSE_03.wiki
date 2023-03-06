@@ -79,7 +79,7 @@ Acceptance Criteria:
 	- And the customer has a <PROJECT> account  
 	- When the customer clicks the button that reads “Add to Cart”  
 	- Then the website should add the product information to the cart page that is associated with the customer’s account.  
-## User Story 14  
+## User Story 6  
 As a customer, I want to be able to be able to navigate to a settings page so that I can manage my personal information.  
 Acceptance Criteria:  
 **Scenario 1:**  
@@ -92,3 +92,23 @@ Acceptance Criteria:
 	- And the customer is on the settings page  
 	- When the customer clicks the option to edit enters new personal information and clicks save   
         - Then the app will display a message saying that “all changes have been saved.”  
+## User Story 7  
+As an admin, I want to approve/deny a product listing.  
+Acceptance Criteria:  
+**Scenario 1:**  
+	Given the admin has logged in  
+	And the seller has submitted a product listing  
+	When the admin selects a pending product listing  
+	Then the product details are displayed  
+	When the admin clicks the button to approve the listing  
+	Then the listing will be unsuspended  
+	And added to the listings available to customers  
+	And a message is sent to the seller announcing the product approval  
+**Scenario 2:**  
+	Given the admin has logged in  
+	And the seller has submitted a product listing  
+	When the admin selects a pending product listing  
+	Then the product details are displayed  
+	When the admin clicks the button to deny the listing  
+	Then the listing remains suspended  
+	And a message is sent to the seller announcing the product denial  
