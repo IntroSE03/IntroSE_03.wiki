@@ -1,45 +1,41 @@
 # Customer User Stories:
-Login  / Create Account  / Browse  / Search / Add to cart / Check out  
+Login  / Create Account  / Browse  / Search / Add to cart / Check out.****  
 
-## User Story: 
+**User Story:**
 As a customer, I want to login to my account.  
-Acceptance Criteria:  
-**Scenario 1:**  
+**Acceptance Criteria:**
+Scenario 1:  
 * Given the customer has accessed the login page and has an account 
 * When the customer enters their correct username and password  
 * Then the website should redirect the customer to their account page with features to the site.
+Scenario 2:  
+* Given the customer has accessed the login page and does not have an account 
+* When the customer clicks the link to create an account  
+* Then the website will redirect the customer to a registration page  
+* Then the customer can fill out their account information  
+* Then an account would me created for customer to login 
+**Task breakdown:**
+* Design user interface
 
-**Scenario 2:**  
-	- Given the customer has accessed the login page and does not have an account 
-	- When the customer clicks the link to create an account  
-	- Then the website will redirect the customer to a registration page  
-	- Then the customer can fill out their account information  
-	- Then an account would me created for customer to login 
-### Task breakdown:
-- Design user interface
--
-
-User Story: 
+**User Story: **
 As a customer, I want to browse available products.  
-Acceptance Criteria:  
-**Scenario 1:**  
-	- Given the customer has accessed the website
-        - When the customer has accessed the shop page
-	- Then the page will display the products.
+**Acceptance Criteria:  **
+Scenario 1: 
+* Given the customer has accessed the website
+* When the customer has accessed the shop page
+* Then the page will display the products.
 ### Task breakdown:
-- Design user interface
--
+* Design user interface
 
-User Story: 
+**User Story: **
 As a customer, I want to search for a specific type of product for sale.  
-Acceptance Criteria:  
-**Scenario 1:**  
-	- Given the customer has accessed the shop page  
-	- When the customer enters information into the search field  
-	- Then the page will display the product information for the products related to the entered information.  
+**Acceptance Criteria:  **
+Scenario 1:  
+* Given the customer has accessed the shop page  
+* When the customer enters information into the search field  
+* Then the page will display the product information for the products related to the entered information.  
 ### Task breakdown:
-- Design user interface
--
+* Design user interface
 
 User Story: 
 As a customer, I want to add products to my cart.  
