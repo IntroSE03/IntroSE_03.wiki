@@ -1,5 +1,5 @@
 # Customer User Stories:
-Login  / Create Account  / Browse  / Search / Add to cart / Check out
+Login  / Create Account  / Browse  / Search / Add to cart / Edit account
 
 ## 1
 **User Story:** 
