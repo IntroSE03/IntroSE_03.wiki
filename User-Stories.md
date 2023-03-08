@@ -20,6 +20,7 @@ Scenario 2:
  
 **Task breakdown:**
 * Design user interface
+* Program functionality for customer accounts 
 
 ## Browse  
 **User Story:**
@@ -34,6 +35,8 @@ Scenario:
 
 **Task breakdown:**
 * Design user interface
+* Generate products to view
+* Program functionality to view products
 
 ## Search 
 **User Story:**
@@ -48,6 +51,8 @@ Scenario:
 
 **Task breakdown:**
 * Design user interface
+* Generate products to view
+* Program functionality to search products
 
 ## Add to cart
 **User Story:**
@@ -63,6 +68,7 @@ Scenario:
  
 **Task breakdown:**
 * Design user interface
+* Program functionality of customer cart
 
 ## Edit account
 **User Story:**
@@ -84,6 +90,7 @@ Scenario 2:
   
 **Task breakdown:**
 * Design user interface
+* Program functionality for customer accounts 
 
 # Admin User Stories: 
 
@@ -114,6 +121,7 @@ Scenario 2:
 
 **Task breakdown:**
 * Design user interface
+* Program functionality for admin accounts
 
 ## Delete user account
 **User Story:**
@@ -128,6 +136,7 @@ Scenario:
  
 **Task breakdown:**
 * Design user interface
+* Program functionality for admin accounts
 
 # Seller User Stories:  
 Update product info / Delete product
@@ -149,6 +158,8 @@ Scenario:
 
 **Task breakdown:**
 * Design user interface
+* Program functionality for seller accounts
+* Generate inventory for seller accounts 
 
 ## Order notifications
 **User Story:**
@@ -163,3 +174,5 @@ Scenario:
 
 **Task breakdown:**
 * Design user interface
+* Program functionality for seller accounts
+* Connect customer actions to seller
