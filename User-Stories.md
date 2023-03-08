@@ -1,84 +1,76 @@
 # Customer User Stories:
-Login  
-Create Account  
-Browse  
+Login  / Create Account  
+Browse  / Search 
 Add to cart  
-Update Account  
 Check out  
-Choose Payment method  
 
-### 1  
-As a customer, I want to login or create to my account.  
+User Story: 
+As a customer, I want to login to my account.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	- Given the customer has accessed the login page  
-	- And the customer has a <PROJECT> account  
-	- And the customer has provided valid input for the entry fields  
+	- Given the customer has accessed the login page and has an account  
 	- When the customer enters their correct username and password  
-	- Then the website should redirect the customer to the account page that displays the account information associated with the customer.  
+	- Then the website should redirect the customer to their account page with features to the site
 **Scenario 2:**  
-	- Given the customer has accessed the login page  
-	- And the customer does not have a <PROJECT> account  
+	- Given the customer has accessed the login page and does not have an account 
 	- When the customer clicks the link to create an account  
 	- Then the website will redirect the customer to a registration page  
-	- Where the customer can fill out their account information  
-	- That will be used to create their new customer account  
+	- Then the customer can fill out their account information  
+	- Then an account would me created for customer to login 
 ### Task breakdown:
+- Design user interface
+-
 
-### 2  
-As a customer, I want to know when I have entered my account information incorrectly so that I can attempt to login again or to recover my account   information or change my password if needed.  
+User Story: 
+As a customer, I want to browse available products.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	- Given the customer has accessed the login page  
-	- And the customer has a <PROJECT> account  
-	- And the customer enters incorrect account information  
-	- Then the login page will display a bold and red message at the top of the login entry fields  
-	- that reads “Username or Password Incorrect”  
-	- And the customer will be provided a link to recover their account information  
-	- Then the website should send a link to the associated account email  
-	- That will contain a link to the change password page  
-	- That will accept customer input  
-	- And update the password information of that customer’s account to the new input  
-### 3  
-As a customer, I want to browse available products for sale.  
-Acceptance Criteria:  
-**Scenario 1:**  
-	- Given the customer has accessed the shop page  
-	- And the customer does not have a <PROJECT> account  
-	- Then the page will display the product information for the products with the highest sales values.  
-**Scenario 2:**  
-	- Given the customer has accessed the shop page  
-	- And the customer does not have a <PROJECT> account  
-	- Then the page will display the product information for products that are related to the customer’s previous order history.  
-### 4  
+	- Given the customer has accessed the website
+        - When the customer has accessed the shop page
+	- Then the page will display the products.
+### Task breakdown:
+- Design user interface
+-
+
+User Story: 
 As a customer, I want to search for a specific type of product for sale.  
 Acceptance Criteria:  
 **Scenario 1:**  
 	- Given the customer has accessed the shop page  
 	- When the customer enters information into the search field  
 	- Then the page will display the product information for the products related to the entered information.  
-### 5  
+### Task breakdown:
+- Design user interface
+-
+
+User Story: 
 As a customer, I want to add products to my cart.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	- Given the customer has accessed the shop page  
-	- And has clicked a product lick that has redirected the customer to a product information page  
-	- And the customer has a <PROJECT> account  
+	- Given the customer has logged in and accessed the shop page  
+	- And has selected a product and redirected to a product information page  
 	- When the customer clicks the button that reads “Add to Cart”  
 	- Then the website should add the product information to the cart page that is associated with the customer’s account.  
-### 6  
-As a customer, I want to be able to be able to navigate to a settings page so that I can manage my personal information.  
+### Task breakdown:
+- Design user interface
+-
+
+User Story: 
+As a customer, I want to be able to be able to navigate to a settings page so that I can manage/change my account information.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	- Given the customer has a <PROJECT> account  
+	- Given the customer has a account  
 	- And the customer is logged in  
 	- When the customer clicks the settings link  
-	- Then the website will redirect the customer to the settings page  
+	- Then the website will redirect the customer to their account settings   
 **Scenario 2:**  
-	- Given the customer is logged in to their <PROJECT> account  
+	- Given the customer is logged in to their account  
 	- And the customer is on the settings page  
-	- When the customer clicks the option to edit enters new personal information and clicks save   
-        - Then the app will display a message saying that “all changes have been saved.”  
+	- When the customer clicks edit and enters new information and clicks save   
+        - Then a display message will read “all changes have been saved.”  
+### Task breakdown:
+- Design user interface
+-
 
 # Admin User Stories: 
 Disable a customer or seller account  
@@ -86,7 +78,7 @@ Delete a customer or seller account
 Field customer complaints  
 Approve product listings  
 
-### 7  
+User Story: 
 As an admin, I want to approve/deny a product listing.  
 Acceptance Criteria:  
 **Scenario 1:**  
@@ -106,6 +98,9 @@ Acceptance Criteria:
 	- When the admin clicks the button to deny the listing  
 	- Then the listing remains suspended  
 	- And a message is sent to the seller announcing the product denial  
+### Task breakdown:
+- Design user interface
+-
 
 # Seller User Stories:  
 Create a product listing  
@@ -114,7 +109,7 @@ Update product info
 Delete products  
 Be notified of sales orders  
 
-### 8  
+User Story: 
 As a seller, I want to add a listing for a product  
 Acceptance Criteria:  
 **Scenario 1:**  
@@ -124,4 +119,7 @@ Acceptance Criteria:
         - When the seller enters product information  
         - Then the <PROJECT> will record the information to the database  
         - Then a message is displayed to the seller that confirms listing addition  
-        - And a message is displayed to the seller says the product is pending review  
+        - And a message is displayed to the seller says the product is pending review 
+### Task breakdown:
+- Design user interface
+- 
