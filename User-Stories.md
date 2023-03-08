@@ -86,9 +86,8 @@ Scenario 2:
 * Design user interface
 
 # Admin User Stories: 
-Disable user account / Delete user account / Field customer complaints  / Approve product listings  
 
-## Approve product listings
+## Approve product listing
 **User Story:**
 As an admin, I want to approve/deny a product listing.  
 
@@ -116,8 +115,22 @@ Scenario 2:
 **Task breakdown:**
 * Design user interface
 
+## Delete user account
+**User Story:**
+As an admin, I want to delete a user's account. 
+ 
+**Acceptance Criteria:**
+
+Scenario:  
+* Given the admin has logged in  
+* When the admin selects account to delete
+* Then the account will be deleted from database 
+ 
+**Task breakdown:**
+* Design user interface
+
 # Seller User Stories:  
-Update product info / Delete product / Sales orders notification  
+Update product info / Delete product
 
 ## Create product listing
 **User Story:**
@@ -133,6 +146,20 @@ Scenario:
 * Then will record the information to the database  
 * Then a message is displayed to the seller that confirms listing addition  
 * And a message is displayed to the seller says the product is pending review 
+
+**Task breakdown:**
+* Design user interface
+
+## Order notification
+**User Story:**
+As a seller, I want to know when customer orders a product in order to provide efficient service.
+ 
+**Acceptance Criteria:**
+
+Scenario:  
+* Given the seller has logged in  
+* When the customer confirms and checks out product from seller  
+* Then a notification will display for seller to fill order to ship
 
 **Task breakdown:**
 * Design user interface
