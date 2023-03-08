@@ -23,7 +23,7 @@ Acceptance Criteria:
 	- Then the website will redirect the customer to a registration page  
 	- Where the customer can fill out their account information  
 	- That will be used to create their new customer account  
-###Task breakdown:
+### Task breakdown:
 
 ### 2  
 As a customer, I want to know when I have entered my account information incorrectly so that I can attempt to login again or to recover my account   information or change my password if needed.  
