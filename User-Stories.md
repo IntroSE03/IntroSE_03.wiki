@@ -150,7 +150,7 @@ Scenario:
 **Task breakdown:**
 * Design user interface
 
-## Order notification
+## Order notifications
 **User Story:**
 As a seller, I want to know when customer orders a product in order to provide efficient service.
  
