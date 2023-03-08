@@ -6,12 +6,12 @@ Add to cart
 Update Account  
 Check out  
 Choose Payment method  
-## Admin User Stories  
+# Admin User Stories  
 Disable a customer or seller account  
 Delete a customer or seller account  
 Field customer complaints  
 Approve product listings  
-#### Seller User Stories  
+# Seller User Stories  
 Create a product listing  
 Upload product photos  
 Update product info  
