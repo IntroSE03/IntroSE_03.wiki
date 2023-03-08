@@ -1,4 +1,4 @@
-# Customer User Stories  
+# Customer User Stories:
 Login  
 Create Account  
 Browse  
@@ -78,7 +78,7 @@ Acceptance Criteria:
 	- When the customer clicks the option to edit enters new personal information and clicks save   
         - Then the app will display a message saying that “all changes have been saved.”  
 
-# Admin User Stories  
+# Admin User Stories: 
 Disable a customer or seller account  
 Delete a customer or seller account  
 Field customer complaints  
@@ -88,24 +88,24 @@ Approve product listings
 As an admin, I want to approve/deny a product listing.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	Given the admin has logged in  
-	And the seller has submitted a product listing  
-	When the admin selects a pending product listing  
-	Then the product details are displayed  
-	When the admin clicks the button to approve the listing  
-	Then the listing will be unsuspended  
-	And added to the listings available to customers  
-	And a message is sent to the seller announcing the product approval  
+	- Given the admin has logged in  
+	- And the seller has submitted a product listing  
+	- When the admin selects a pending product listing  
+	- Then the product details are displayed  
+	- When the admin clicks the button to approve the listing  
+	- Then the listing will be unsuspended  
+	- And added to the listings available to customers  
+	- And a message is sent to the seller announcing the product approval  
 **Scenario 2:**  
-	Given the admin has logged in  
-	And the seller has submitted a product listing  
-	When the admin selects a pending product listing  
-	Then the product details are displayed  
-	When the admin clicks the button to deny the listing  
-	Then the listing remains suspended  
-	And a message is sent to the seller announcing the product denial  
+	- Given the admin has logged in  
+	- And the seller has submitted a product listing  
+	- When the admin selects a pending product listing  
+	- Then the product details are displayed  
+	- When the admin clicks the button to deny the listing  
+	- Then the listing remains suspended  
+	- And a message is sent to the seller announcing the product denial  
 
-# Seller User Stories  
+# Seller User Stories:  
 Create a product listing  
 Upload product photos  
 Update product info  
@@ -116,11 +116,10 @@ Be notified of sales orders
 As a seller, I want to add a listing for a product  
 Acceptance Criteria:  
 **Scenario 1:**  
-        Given the seller has logged in  
-        When the seller selects to add a new listing  
-        Then the <PROJECT> will redirect to an entry form  
-        When the seller enters product information  
-        Then the <PROJECT> will record the information to the database  
-        Then a message is displayed to the seller that confirms listing addition  
-        And a message is displayed to the seller says the product is pending review  
-
+        - Given the seller has logged in  
+        - When the seller selects to add a new listing  
+        - Then the <PROJECT> will redirect to an entry form  
+        - When the seller enters product information  
+        - Then the <PROJECT> will record the information to the database  
+        - Then a message is displayed to the seller that confirms listing addition  
+        - And a message is displayed to the seller says the product is pending review  
