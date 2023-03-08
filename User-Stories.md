@@ -42,7 +42,7 @@ As a customer, I want to search for a specific type of product for sale.
 
 **Acceptance Criteria:**
 
-Scenario 1:  
+Scenario:  
 * Given the customer has accessed the shop page  
 * When the customer enters information into the search field  
 * Then the page will display the product information for the products related to the entered information 
@@ -56,7 +56,7 @@ As a customer, I want to add products to my cart.
 
 **Acceptance Criteria:**
 
-Scenario 1:
+Scenario:
 * Given the customer has logged in and accessed the shop page  
 * And has selected a product and redirected to a product information page  
 * When the customer clicks the button that reads “Add to Cart”  
