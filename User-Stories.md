@@ -1,7 +1,6 @@
 # Customer User Stories:
-Login  / Create Account  / Browse  / Search / Add to cart / Edit account
 
-## 1
+## Login / Create Account
 **User Story:** 
 As a customer, I want to login to my account.
   
@@ -22,7 +21,7 @@ Scenario 2:
 **Task breakdown:**
 * Design user interface
 
-## 2
+## Browse  
 **User Story:**
 As a customer, I want to browse available products.  
 
@@ -36,7 +35,7 @@ Scenario:
 **Task breakdown:**
 * Design user interface
 
-## 3
+## Search 
 **User Story:**
 As a customer, I want to search for a specific type of product for sale.  
 
@@ -50,7 +49,7 @@ Scenario:
 **Task breakdown:**
 * Design user interface
 
-## 4
+## Add to cart
 **User Story:**
 As a customer, I want to add products to my cart.  
 
@@ -65,7 +64,7 @@ Scenario:
 **Task breakdown:**
 * Design user interface
 
-## 5
+## Edit account
 **User Story:**
 As a customer, I want to be able to be able to navigate to a settings page so that I can manage/change my account information.  
 
@@ -75,7 +74,8 @@ Scenario 1:
 * Given the customer has an account  
 * And the customer is logged in  
 * When the customer clicks the settings link  
-* Then the website will redirect the customer to their account settings.   
+* Then the website will redirect the customer to their account settings
+   
 Scenario 2:  
 * Given the customer is logged in to their account  
 * And the customer is on the settings page  
@@ -88,7 +88,7 @@ Scenario 2:
 # Admin User Stories: 
 Disable user account / Delete user account / Field customer complaints  / Approve product listings  
 
-## 6
+## Approve product listings
 **User Story:**
 As an admin, I want to approve/deny a product listing.  
 
@@ -102,7 +102,8 @@ Scenario 1:
 * When the admin clicks the button to approve the listing  
 * Then the listing will be unsuspended  
 * And added to the listings available to customers  
-* And a message is sent to the seller announcing the product approval 
+* And a message is sent to the seller announcing the product approval
+ 
 Scenario 2:  
 * Given the admin has logged in  
 * And the seller has submitted a product listing  
@@ -116,9 +117,9 @@ Scenario 2:
 * Design user interface
 
 # Seller User Stories:  
-Create a product listing / Update product info / Delete product / Sales orders notification  
+Update product info / Delete product / Sales orders notification  
 
-## 7
+## Create product listing
 **User Story:**
 As a seller, I want to add a listing for a product 
  
