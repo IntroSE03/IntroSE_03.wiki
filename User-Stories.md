@@ -6,19 +6,6 @@ Add to cart
 Update Account  
 Check out  
 Choose Payment method  
-# Admin User Stories  
-Disable a customer or seller account  
-Delete a customer or seller account  
-Field customer complaints  
-Approve product listings  
-# Seller User Stories  
-Create a product listing  
-Upload product photos  
-Update product info  
-Delete products  
-Be notified of sales orders  
-
-
 
 ## User Story 1  
 As a customer, I want to login to my <PROJECT> account.  
@@ -90,6 +77,13 @@ Acceptance Criteria:
 	- And the customer is on the settings page  
 	- When the customer clicks the option to edit enters new personal information and clicks save   
         - Then the app will display a message saying that “all changes have been saved.”  
+
+# Admin User Stories  
+Disable a customer or seller account  
+Delete a customer or seller account  
+Field customer complaints  
+Approve product listings  
+
 ## User Story 7  
 As an admin, I want to approve/deny a product listing.  
 Acceptance Criteria:  
@@ -110,6 +104,14 @@ Acceptance Criteria:
 	When the admin clicks the button to deny the listing  
 	Then the listing remains suspended  
 	And a message is sent to the seller announcing the product denial  
+
+# Seller User Stories  
+Create a product listing  
+Upload product photos  
+Update product info  
+Delete products  
+Be notified of sales orders  
+
 ## User Story 8  
 As a seller, I want to add a listing for a product  
 Acceptance Criteria:  
