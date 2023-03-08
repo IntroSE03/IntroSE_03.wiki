@@ -7,7 +7,7 @@ Update Account
 Check out  
 Choose Payment method  
 
-## 1  
+### 1  
 As a customer, I want to login to my <PROJECT> account.  
 Acceptance Criteria:  
 **Scenario 1:**  
