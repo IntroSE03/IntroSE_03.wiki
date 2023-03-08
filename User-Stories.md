@@ -8,9 +8,10 @@ User Story:
 As a customer, I want to login to my account.  
 Acceptance Criteria:  
 **Scenario 1:**  
-	- Given the customer has accessed the login page and has an account  
-	- When the customer enters their correct username and password  
-	- Then the website should redirect the customer to their account page with features to the site
+* - Given the customer has accessed the login page and has an account 
+* - When the customer enters their correct username and password  
+* - Then the website should redirect the customer to their account page with features to the site.
+
 **Scenario 2:**  
 	- Given the customer has accessed the login page and does not have an account 
 	- When the customer clicks the link to create an account  
@@ -62,12 +63,12 @@ Acceptance Criteria:
 	- Given the customer has a account  
 	- And the customer is logged in  
 	- When the customer clicks the settings link  
-	- Then the website will redirect the customer to their account settings   
+	- Then the website will redirect the customer to their account settings.   
 **Scenario 2:**  
 	- Given the customer is logged in to their account  
 	- And the customer is on the settings page  
 	- When the customer clicks edit and enters new information and clicks save   
-        - Then a display message will read “all changes have been saved.”  
+        - Then a display message will read “all changes have been saved.”.  
 ### Task breakdown:
 - Design user interface
 -
@@ -89,7 +90,7 @@ Acceptance Criteria:
 	- When the admin clicks the button to approve the listing  
 	- Then the listing will be unsuspended  
 	- And added to the listings available to customers  
-	- And a message is sent to the seller announcing the product approval  
+	- And a message is sent to the seller announcing the product approval.  
 **Scenario 2:**  
 	- Given the admin has logged in  
 	- And the seller has submitted a product listing  
@@ -97,7 +98,7 @@ Acceptance Criteria:
 	- Then the product details are displayed  
 	- When the admin clicks the button to deny the listing  
 	- Then the listing remains suspended  
-	- And a message is sent to the seller announcing the product denial  
+	- And a message is sent to the seller announcing the product denial.  
 ### Task breakdown:
 - Design user interface
 -
