@@ -8,7 +8,7 @@ Check out
 Choose Payment method  
 
 ### 1  
-As a customer, I want to login or create an to my <PROJECT> account.  
+As a customer, I want to login or create to my account.  
 Acceptance Criteria:  
 **Scenario 1:**  
 	- Given the customer has accessed the login page  
