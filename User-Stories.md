@@ -1,8 +1,5 @@
 # Customer User Stories:
-Login  / Create Account  
-Browse  / Search 
-Add to cart  
-Check out  
+Login  / Create Account  / Browse  / Search / Add to cart / Check out  
 
 User Story: 
 As a customer, I want to login to my account.  
