@@ -8,9 +8,9 @@ User Story:
 As a customer, I want to login to my account.  
 Acceptance Criteria:  
 **Scenario 1:**  
-* - Given the customer has accessed the login page and has an account 
-* - When the customer enters their correct username and password  
-* - Then the website should redirect the customer to their account page with features to the site.
+* Given the customer has accessed the login page and has an account 
+* When the customer enters their correct username and password  
+* Then the website should redirect the customer to their account page with features to the site.
 
 **Scenario 2:**  
 	- Given the customer has accessed the login page and does not have an account 
