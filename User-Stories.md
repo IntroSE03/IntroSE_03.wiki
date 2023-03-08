@@ -1,6 +1,4 @@
-# User Stories
-
-## Customer User Stories  
+# Customer User Stories  
 Login  
 Create Account  
 Browse  
@@ -8,7 +6,7 @@ Add to cart
 Update Account  
 Check out  
 Choose Payment method  
-### Admin User Stories  
+## Admin User Stories  
 Disable a customer or seller account  
 Delete a customer or seller account  
 Field customer complaints  
