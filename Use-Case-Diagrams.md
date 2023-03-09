@@ -10,7 +10,7 @@ Delete account
 
 ![Seller use case jpg](https://github.com/ClaireG-J/IntroSE_03/blob/a58f88d33a1f658cb5f62131131ece254887dd1b/UseCase_Seller.jpg)
 
-## Buyer:  
+## Customer:  
 Add to cart  
 remove from cart  
 edit cart  
