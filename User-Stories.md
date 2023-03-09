@@ -124,7 +124,6 @@ Scenario 2:
 * Program functionality for admin accounts
 
 # Seller User Stories:  
-Update product info / Delete product
 
 ## Create product listing
 **User Story:**
