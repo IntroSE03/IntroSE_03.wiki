@@ -123,21 +123,6 @@ Scenario 2:
 * Design user interface
 * Program functionality for admin accounts
 
-## Delete user account
-**User Story:**
-As an admin, I want to delete a user's account. 
- 
-**Acceptance Criteria:**
-
-Scenario:  
-* Given the admin has logged in  
-* When the admin selects account to delete
-* Then the account will be deleted from database 
- 
-**Task breakdown:**
-* Design user interface
-* Program functionality for admin accounts
-
 # Seller User Stories:  
 Update product info / Delete product
 
@@ -161,18 +146,3 @@ Scenario:
 * Program functionality for seller accounts
 * Generate inventory for seller accounts 
 
-## Order notifications
-**User Story:**
-As a seller, I want to know when customer orders a product in order to provide efficient service.
- 
-**Acceptance Criteria:**
-
-Scenario:  
-* Given the seller has logged in  
-* When the customer confirms and checks out product from seller  
-* Then a notification will display for seller to fill order to ship
-
-**Task breakdown:**
-* Design user interface
-* Program functionality for seller accounts
-* Connect customer actions to seller
