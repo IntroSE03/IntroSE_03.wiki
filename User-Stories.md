@@ -1,6 +1,6 @@
-# Customer User Stories:
+# Customer User Stories
 
-## Login / Create Account
+## Login / Create an account
 **User Story:** 
 As a customer, I want to login to my account.
   
@@ -54,7 +54,7 @@ Scenario:
 * Generate products to view
 * Program functionality to search products
 
-## Add to cart
+## Add an item to cart
 **User Story:**
 As a customer, I want to add products to my cart.  
 
@@ -92,9 +92,9 @@ Scenario 2:
 * Design user interface
 * Program functionality for customer accounts 
 
-# Admin User Stories: 
+# Admin User Stories 
 
-## Approve product listing
+## Approve a product listing
 **User Story:**
 As an admin, I want to approve/deny a product listing.  
 
@@ -123,9 +123,9 @@ Scenario 2:
 * Design user interface
 * Program functionality for admin accounts
 
-# Seller User Stories:  
+# Seller User Stories  
 
-## Create product listing
+## Create a product listing
 **User Story:**
 As a seller, I want to add a listing for a product 
  
