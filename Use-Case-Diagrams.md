@@ -1,4 +1,4 @@
-## Seller 
+# Seller 
 Create an account  
 Edit account information  
 Delete an account  
@@ -12,7 +12,7 @@ Withdraw payment
 
 ![Seller use case jpg](https://github.com/ClaireG-J/IntroSE_03/blob/a58f88d33a1f658cb5f62131131ece254887dd1b/UseCase_Seller.jpg)
 
-## Customer  
+# Customer  
 Create an account  
 Edit account information  
 Delete an account  
@@ -25,7 +25,7 @@ Edit cart
 
 ![Buyer Use Case](https://github.com/ClaireG-J/IntroSE_03/blob/a58f88d33a1f658cb5f62131131ece254887dd1b/UseCase_Buyer.jpg)
 
-## Admin  
+# Admin  
 Create an account  
 Edit account information  
 Delete an account  
