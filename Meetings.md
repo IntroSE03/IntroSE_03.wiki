@@ -124,3 +124,16 @@ Sequence diagrams complete
 User stories 7 and 8 created  
 Architecture Diagram started  
 Component-level Diagrams started  
+
+# Sprint 3
+
+
+**3/20/23  
+3:30 - 5:00 pm**  
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett*  
+Reviewed deliverables and rubric for Sprint 3  
+Allocated user interface responsibilities to Katelynn Jett  
+Allocated unit testing responsibilities to Wyatt Shanahan  
+Allocated database responsibilities to Claire Justis  
+User class responsibilities TBD  
+
