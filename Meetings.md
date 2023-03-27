@@ -137,3 +137,12 @@ Allocated unit testing responsibilities to Wyatt Shanahan
 Allocated database responsibilities to Claire Justis  
 User class responsibilities TBD  
 
+
+**3/20/23  
+3:30 - 6:00 pm**  
+*Contributors present: Claire Justis, Wyatt Shanahan, Katelynn Jett, Marasia Harris* 
+User Base Class established  
+Login functionality established  
+Seller User Class established  
+Seller Add Inventory established  
+Above classes are currently in CLI format, need to be converted to Django  
