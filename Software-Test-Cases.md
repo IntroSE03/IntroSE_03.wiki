@@ -17,11 +17,17 @@ This wiki page contains explanations of each software test case used for testing
 
 # Customer Test Cases
 
-*
-*
-*
-*
-*
-*
+* test_customer_cart_view
+     * tests for accessibility to view items in the cart
+* test_customer_order_view
+     * tests for accessibility to view orders
+* test_customer_retrieve_products
+     * tests for ability to query for and return all unsuspended products
+* test_customer_return_view
+     * tests for ability to view returns
+* test_customer_search_inv
+     * tests for ability to search for filtered items in the inventory
+* test_customer_view_home
+     * tests for the ability to view the homepage of the store
 
 # Login Test Cases
