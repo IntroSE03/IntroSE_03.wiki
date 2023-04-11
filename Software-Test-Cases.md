@@ -3,13 +3,13 @@ This wiki page contains explanations of each software test case used for testing
 # Admin Test Cases
 
 * test_admin_edit_inv
-     * test description
+     * tests that the administrator is able to access django's administration portal to edit inventory items, including the SusFlag (suspends the product listing)
 * test_admin_edit_ordr
-     * test descirption
+     * tests that the administrator is able to access django's administration portal to edit in-process orders
 * test_admin_edit_return
-     * test description
+     * tests that the administrator is able to access django's administration portal to edit product returns
 * test_admin_edit_usr
-     * test description
+     * tests that the administrator is able to access django's administration portal to edit user accounts, including the SusFlag (suspends the user account)
 * test_admin_view_products
      * tests that the administrator is able to view products, including the product suspension status
 * test_admin_view_users
