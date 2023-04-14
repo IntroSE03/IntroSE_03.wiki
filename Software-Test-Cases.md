@@ -31,3 +31,14 @@ This wiki page contains explanations of each software test case used for testing
      * tests for the ability to view the homepage of the store
 
 # Login Test Cases
+
+* test_login_admin
+     * tests admin login functionality using correct credentials
+* test_login_func
+     * tests that the login page is actually accessible and the login function calls the page
+* test_login_signup_url
+     * tests that the signup page can be resolved and loaded correctly
+* test_login_url_is_resolved
+     * tests that the login page can be resolved and loaded correctly
+* test_login_TBW
+     * holder text
