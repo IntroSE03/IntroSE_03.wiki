@@ -22,6 +22,25 @@ Scenario 2:
 * Design user interface
 * Program functionality for customer accounts 
 
+**Acceptance Test**  
+Scenario 1:  
+1. Access Shop page through link  
+2. Click Login  
+3. Input Username  
+4. Input Password  
+5. Click Submit Button  
+6. Logged in Shop Page Shown  
+Scenario 2:  
+1. Access Shop page through link  
+2. Click Signup  
+3. Input Information  
+4. Click Submit  
+5. Log in (once verified by Admin)  
+6. Logged in Shop Page Shown
+
+*Test complete*  
+
+
 ## Browse  
 **User Story:**
 As a customer, I want to browse available products.  
@@ -37,6 +56,13 @@ Scenario:
 * Design user interface
 * Generate products to view
 * Program functionality to view products
+
+**Acceptance Test**  
+1. Log in (as in previous US)  
+2. Shop page appears  
+3. Products appear and are interactible  
+*Test complete*
+
 
 ## Search 
 **User Story:**
@@ -54,6 +80,16 @@ Scenario:
 * Generate products to view
 * Program functionality to search products
 
+**Acceptance Test**  
+1. Login (as in previous US)  
+2. Click the entry field in the search bar  
+3. Enter a product name  
+4. Click the Search button  
+5. Relevant Products (and only relevant products) appear  
+*Test complete*
+
+
+
 ## Add an item to cart
 **User Story:**
 As a customer, I want to add products to my cart.  
@@ -69,6 +105,13 @@ Scenario:
 **Task breakdown:**
 * Design user interface
 * Program functionality of customer cart
+
+**Acceptance Test**  
+1. Login (as in previous US)  
+2. Click Add to Cart Button on a Product  
+3. Click on "Cart" button in the top bar of the page  
+4. Item appears in Cart page  
+*Test complete*  
 
 ## Edit account
 **User Story:**
@@ -91,6 +134,17 @@ Scenario 2:
 **Task breakdown:**
 * Design user interface
 * Program functionality for customer accounts 
+
+**Acceptance Test**  
+1. Login (as with previous US)  
+2. Click on "Settings" button in the top corner of the page  
+3. Settings page appears  
+4. Click Edit button  
+5. Enter information  
+6. Click confirm  
+7. Page/Login reflects changes  
+*Test non-essential to Sprint 3 requirements, to be implemented in Sprint 4*
+
 
 # Admin User Stories 
 
@@ -123,6 +177,18 @@ Scenario 2:
 * Design user interface
 * Program functionality for admin accounts
 
+**Acceptance Test**  
+1. Access shop page  
+2. Access Admin page by altering the url  
+3. Login using credentials  
+4. Click on Products tab  
+5. Click on a Product  
+6. Change SusFlag attribute to 1 for suspended, 0 for unsuspended  
+(suspended products will not be shown on the shop page)  
+*Test complete*  
+
+
+
 # Seller User Stories  
 
 ## Create a product listing
@@ -145,3 +211,10 @@ Scenario:
 * Program functionality for seller accounts
 * Generate inventory for seller accounts 
 
+**Acceptance Test**  
+1. Login (same as previous US)  
+2. Click on Add listing page  
+3. Enter product information  
+4. Click submit  
+5. View confirmation  
+*Test non-essential to Sprint 3 requirements, to be implemented in Sprint 4*
