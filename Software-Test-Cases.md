@@ -42,3 +42,16 @@ This wiki page contains explanations of each software test case used for testing
      * tests that the signup page is accessibly and called correctly (required to login if no account)
 * test_login_url_is_resolved
      * tests that the login page can be resolved and loaded correctly
+
+# Seller Test Cases
+
+* test_seller_email_retrieve
+     * tests that the seller email retrieval function functions correctly
+* test_seller_exists
+     * tests that the seller existence function works correctly
+* test_seller_magasin_données
+     * tests that the seller data is stored and retrieved correctly
+* test_seller_signup_view
+     * tests that the seller signup page loads and resolves as intended
+* test_seller_signup
+     * tests that the seller view function works correctly
