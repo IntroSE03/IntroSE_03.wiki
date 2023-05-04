@@ -143,7 +143,7 @@ Scenario 2:
 5. Enter information  
 6. Click confirm  
 7. Page/Login reflects changes  
-*Test non-essential to Sprint 3 requirements, to be implemented in Sprint 4*
+*Test complete*
 
 
 # Admin User Stories 
@@ -217,4 +217,4 @@ Scenario:
 3. Enter product information  
 4. Click submit  
 5. View confirmation  
-*Test non-essential to Sprint 3 requirements, to be implemented in Sprint 4*
+*Test complete*
